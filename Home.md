@@ -1,6 +1,6 @@
 ## Welcome to the REAL wiki!
 
-These pieces are created using the TPS ISAM I/O sub-system for simplicity and ease of understanding. You need an SQL implementation? Convert the piece you find useful using the **[DCT2SQL](https://github.com/RobertArtigas/DCT2SQL)** templates, and please consider doing a webinar on ClarionLive about what it took to complete, and what you learned about the process. We will thank you for sharing your experience.
+These pieces are created using the TPS ISAM I/O sub-system for simplicity and ease of understanding. You need an SQL implementation? Convert the piece you find useful using the **[DCT2SQL](https://github.com/RobertArtigas/DCT2SQL)** templates, and please consider doing a webinar on _**ClarionLive**_ about what it took to complete, and what you learned about the process. We will thank you for sharing your experience.
 
 ##
 ###
