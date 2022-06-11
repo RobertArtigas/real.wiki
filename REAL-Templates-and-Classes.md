@@ -11,7 +11,7 @@ These are the templates and classes that are specific for this framework
 
 ##
 
-I said maybe (I said maybe)<br/>
+Because maybe (I said maybe)<br/>
 You're going to be the one that saves me<br/>
 And after all<br/>
 You're my wonderwall.<br/> 
