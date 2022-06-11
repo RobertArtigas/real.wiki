@@ -1,5 +1,0 @@
-## RYB Templates/Classes
-
-##
-
-##
