@@ -6,7 +6,7 @@ These pieces are created using the TPS ISAM I/O sub-system for simplicity and ea
 
 * [RYB Templates/Classes](https://github.com/RobertArtigas/real/wiki/RYB-Templates-and-Classes) - **[GitHub Repository](https://github.com/RobertArtigas/RYB)**
 * [REAL Dictionary Directory](https://github.com/RobertArtigas/real/wiki/REAL-Dictionary-Directory)
-* [REAL Templates and Classes](https://github.com/RobertArtigas/real/wiki/REAL-Dictionary-Directory)
+* [REAL Templates and Classes](https://github.com/RobertArtigas/real/wiki/REAL-Templates-and-Classes)
 
 ##
 ###
