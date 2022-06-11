@@ -1,5 +1,14 @@
 Things to recall and take into consideration
 
+##
+###
+
+[Code](https://github.com/RobertArtigas/real)
+[Wiki](https://github.com/RobertArtigas/real/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
 
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220609_01_CODING.PNG)
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220609_02_CODING.PNG)
@@ -33,3 +42,14 @@ Things to recall and take into consideration
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220609_28_CODING.PNG)
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220609_29_CODING.PNG)
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220609_30_CODING.PNG)
+
+##
+###
+
+[Code](https://github.com/RobertArtigas/real)
+[Wiki](https://github.com/RobertArtigas/real/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
