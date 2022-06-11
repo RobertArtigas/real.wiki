@@ -1,4 +1,4 @@
-This contains the different dictionaries used in the applications. 
+This contains the different dictionaries used in the applications for this framework. 
 
 ## rybabc.dct
 
