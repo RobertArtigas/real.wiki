@@ -10,3 +10,9 @@ The RYB Templates and Classes are used for basic programming requirements. They 
 
 ##
 
+Victory and defeat, pleasure and pain, are all the same.<br/>
+Act, but don't reflect on the fruits of the act.<br/>
+Forget desire; seek detachment.<br/>
+_- Krishna to Arjuna_
+
+##
