@@ -653,6 +653,7 @@ Things to recall and take into consideration
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_37_CODING.PNG)
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_38_CODING.PNG)
 ![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_39_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_40_CODING.PNG)
 
 ##
 ###
@@ -663,3 +664,39 @@ Things to recall and take into consideration
 [Repositories](https://github.com/RobertArtigas?tab=repositories)
 
 ##
+
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_41_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_42_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_43_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_44_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_45_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_46_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_47_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_48_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_49_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_50_CODING.PNG)
+
+##
+###
+
+[Code](https://github.com/RobertArtigas/real)
+[Wiki](https://github.com/RobertArtigas/real/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_51_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_52_CODING.PNG)
+![A](https://github.com/RobertArtigas/reality/blob/main/Internal/Images/20220708_53_CODING.PNG)
+
+##
+###
+
+[Code](https://github.com/RobertArtigas/real)
+[Wiki](https://github.com/RobertArtigas/real/wiki) 
+[Main](https://github.com/RobertArtigas) 
+[Repositories](https://github.com/RobertArtigas?tab=repositories)
+
+##
+
