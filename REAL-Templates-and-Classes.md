@@ -11,10 +11,10 @@ These are the templates and classes that are specific for this framework
 
 ##
 
-Because maybe (I said maybe)<br/>
-You're going to be the one that saves me<br/>
-And after all<br/>
-You're my wonderwall.<br/> 
-_Wonderwall - Oasis_
+The strength of a civilization <br/>
+is not measured by its ability <br/>
+to fight wars, but rather by its <br/>
+ability to prevent them. <br/> 
+_Gene Roddenberry_
 
 ##
